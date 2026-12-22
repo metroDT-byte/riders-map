@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rider's Map">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="0.55" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="60%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#07080f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="#07080f"/>
+  <rect width="512" height="512" rx="108" fill="url(#glow)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#g)" stroke-width="18"/>
+  <g fill="none" stroke="#e9e8f6" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="148" cy="338" r="62"/>
+    <circle cx="364" cy="338" r="62"/>
+    <path d="M148 338l78-128h92l46 128"/>
+    <path d="M226 210l-28-52h58"/>
+    <path d="M256 210l48 128"/>
+  </g>
+  <circle cx="256" cy="168" r="16" fill="#22d3ee"/>
+</svg>
