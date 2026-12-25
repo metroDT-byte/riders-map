@@ -1,6 +1,6 @@
-const CACHE = "riders-map-v3";
+const CACHE = "riders-map-v5";
 const SCOPE = self.registration.scope;
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"].map(
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./tle/fallback.tle"].map(
   (path) => new URL(path, SCOPE).href,
 );
 
@@ -34,7 +34,7 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() => cached || caches.match(new URL("./index.html", SCOPE).href));
-      return cached || fetched;
+      return fetched.catch(() => cached || caches.match(new URL("./index.html", SCOPE).href));
     }),
   );
 });
