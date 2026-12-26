@@ -1,0 +1,12 @@
+{
+  "source": "US Space Command decay predictions via Orbit Codex, snapshot 2026-12-24",
+  "note": "Day-only predictions can shift by days.",
+  "items": [
+    { "id": "sl3", "name": "SL-3 rocket body", "norad": 5118, "when": "2026-12-26T18:00:00Z", "detail": "Large Russian rocket body, about 1.4 t. Predicted around Dec 26." },
+    { "id": "electron-kick", "name": "Electron Kick Stage", "norad": 101680, "when": "2026-12-27T18:00:00Z", "detail": "Rocket Lab kick stage. Predicted around Dec 27." },
+    { "id": "vigoride5", "name": "Vigoride 5", "norad": 55056, "when": "2026-12-29T18:00:00Z", "detail": "Momentus tug, about 363 kg. Predicted around Dec 29." },
+    { "id": "sz21", "name": "Shenzhou 21 module", "norad": 66515, "when": "2027-01-02T18:00:00Z", "detail": "Chinese orbital module, about 1.8 t. Predicted around Jan 2." },
+    { "id": "pegasus", "name": "Pegasus rocket body", "norad": 69793, "when": "2027-01-02T20:00:00Z", "detail": "Large Pegasus upper stage. Predicted around Jan 2." },
+    { "id": "firefly", "name": "Firefly Alpha rocket body", "norad": 60210, "when": "2027-01-14T18:00:00Z", "detail": "Large Firefly Alpha stage, about 909 kg. Predicted around Jan 14." }
+  ]
+}
