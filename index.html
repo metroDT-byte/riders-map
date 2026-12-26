@@ -13,10 +13,30 @@
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <title>Rider's Map</title>
-    <script type="module" crossorigin src="./assets/index-B55YPSF5.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-XWLa09dR.css">
+    <script>
+      try {
+        if (localStorage.getItem("riders-night-vision") === "1") {
+          document.documentElement.setAttribute("data-night-vision", "true");
+          var theme = document.querySelector('meta[name="theme-color"]');
+          if (theme) theme.setAttribute("content", "#140000");
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-jbMRc3KF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJm0rKLZ.css">
   </head>
   <body>
+    <svg class="nv-defs" aria-hidden="true" focusable="false">
+      <filter id="riders-night-vision" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="0.2126 0.7152 0.0722 0 0
+                  0 0 0 0 0
+                  0 0 0 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+    </svg>
     <div id="root"></div>
   </body>
 </html>

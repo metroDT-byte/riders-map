@@ -1,4 +1,4 @@
-const CACHE = "riders-map-v11";
+const CACHE = "riders-map-v26";
 const SCOPE = self.registration.scope;
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./tle/fallback.tle", "./tle/starlink.tle", "./tle/bluewalker.tle", "./dem/ozarks.json", "./events/launches.json", "./events/fireballs.json", "./events/kp.json", "./events/reentries.json"].map(
   (path) => new URL(path, SCOPE).href,
