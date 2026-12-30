@@ -1,7 +1,7 @@
 {
-  "name": "Rider's Map",
-  "short_name": "Rider's Map",
-  "description": "Farmington, AR motorcycle routes, ride HUD, and dark-sky briefing for Colin's purple crackle-tank bobber.",
+  "name": "Rider's Map Parsons",
+  "short_name": "Parsons Map",
+  "description": "Parsons, Kansas practice routes, ride log, and dark-sky briefing.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
