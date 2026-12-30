@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07080f" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Rider's Map" />
+    <meta name="description" content="Rider's Map: paved Parsons, KS motorcycle routes, ride HUD, and dark-sky briefing." />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <title>Rider's Map · Parsons</title>
+    <script>
+      try {
+        if (localStorage.getItem("parsons-night-vision") === "1") {
+          document.documentElement.setAttribute("data-night-vision", "true");
+          var theme = document.querySelector('meta[name="theme-color"]');
+          if (theme) theme.setAttribute("content", "#140000");
+        }
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="./assets/index-jbMRc3KF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CJm0rKLZ.css">
+  </head>
+  <body>
+    <svg class="nv-defs" aria-hidden="true" focusable="false">
+      <filter id="parsons-night-vision" color-interpolation-filters="sRGB">
+        <feColorMatrix
+          type="matrix"
+          values="0.2126 0.7152 0.0722 0 0
+                  0 0 0 0 0
+                  0 0 0 0 0
+                  0 0 0 1 0"
+        />
+      </filter>
+    </svg>
+    <div id="root"></div>
+  </body>
+</html>
