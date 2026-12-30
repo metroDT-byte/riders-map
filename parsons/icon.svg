@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rider's Map">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="0.55" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="58%">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#07080f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="#07080f"/>
+  <rect width="512" height="512" rx="108" fill="url(#glow)"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="url(#g)" stroke-width="18"/>
+  <circle cx="256" cy="256" r="118" fill="none" stroke="#c084fc" stroke-width="16" opacity=".45"/>
+  <circle cx="256" cy="256" r="54" fill="#f5e9ff"/>
+  <circle cx="256" cy="256" r="28" fill="#a855f7"/>
+</svg>
